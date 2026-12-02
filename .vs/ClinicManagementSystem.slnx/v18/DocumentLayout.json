@@ -1,0 +1,144 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\ClinicManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|c:\\users\\user\\source\\repos\\clinicmanagementsystem\\clinicmanagementsystem\\forms\\patientprescriptionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|solutionrelative:clinicmanagementsystem\\forms\\patientprescriptionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|c:\\users\\user\\source\\repos\\clinicmanagementsystem\\clinicmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|solutionrelative:clinicmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|c:\\users\\user\\source\\repos\\clinicmanagementsystem\\clinicmanagementsystem\\database\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|solutionrelative:clinicmanagementsystem\\database\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|c:\\users\\user\\source\\repos\\clinicmanagementsystem\\clinicmanagementsystem\\forms\\settingsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|solutionrelative:clinicmanagementsystem\\forms\\settingsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|c:\\users\\user\\source\\repos\\clinicmanagementsystem\\clinicmanagementsystem\\database\\localconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|solutionrelative:clinicmanagementsystem\\database\\localconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|c:\\users\\user\\source\\repos\\clinicmanagementsystem\\clinicmanagementsystem\\database\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|solutionrelative:clinicmanagementsystem\\database\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|c:\\users\\user\\source\\repos\\clinicmanagementsystem\\clinicmanagementsystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|solutionrelative:clinicmanagementsystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PatientPrescriptionForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Forms\\PatientPrescriptionForm.cs",
+              "RelativeDocumentMoniker": "ClinicManagementSystem\\Forms\\PatientPrescriptionForm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Forms\\PatientPrescriptionForm.cs",
+              "RelativeToolTip": "ClinicManagementSystem\\Forms\\PatientPrescriptionForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-26T08:16:26.526Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "ClinicManagementSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Program.cs",
+              "RelativeToolTip": "ClinicManagementSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-14T07:16:56.425Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppSettings.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Database\\AppSettings.cs",
+              "RelativeDocumentMoniker": "ClinicManagementSystem\\Database\\AppSettings.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Database\\AppSettings.cs",
+              "RelativeToolTip": "ClinicManagementSystem\\Database\\AppSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-01T06:20:44.39Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LocalConfig.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Database\\LocalConfig.cs",
+              "RelativeDocumentMoniker": "ClinicManagementSystem\\Database\\LocalConfig.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Database\\LocalConfig.cs",
+              "RelativeToolTip": "ClinicManagementSystem\\Database\\LocalConfig.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwFUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-18T07:39:44.248Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SettingsForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Forms\\SettingsForm.cs",
+              "RelativeDocumentMoniker": "ClinicManagementSystem\\Forms\\SettingsForm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Forms\\SettingsForm.cs",
+              "RelativeToolTip": "ClinicManagementSystem\\Forms\\SettingsForm.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAcwFIBAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-17T05:31:06.874Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "ClinicManagementSystem\\Form1.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Form1.cs",
+              "RelativeToolTip": "ClinicManagementSystem\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIELAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-14T06:38:46.666Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DBHelper.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Database\\DBHelper.cs",
+              "RelativeDocumentMoniker": "ClinicManagementSystem\\Database\\DBHelper.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Database\\DBHelper.cs",
+              "RelativeToolTip": "ClinicManagementSystem\\Database\\DBHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-14T06:31:57.46Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

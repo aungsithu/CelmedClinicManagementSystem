@@ -1,0 +1,95 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\ActivityLogForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\AppointmentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\BillingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\CalendarForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\ClientSetupForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\DoctorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\DrugForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\DrugImportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\DrugInventoryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FirstTimeSetupForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\LabOrderForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\LabResultForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\LabTestForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\MedicalCertificateForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\NetworkSetupForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\OrderBillingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\PackageForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\PackageManagementForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\PatientDetailForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\PatientForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\PatientPrescriptionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\PrescriptionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\SellPackageForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\SettingsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\StockInForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\TreatmentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\UserForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\UseSessionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

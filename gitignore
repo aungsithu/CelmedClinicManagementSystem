@@ -1,0 +1,30 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# Sensitive config — DO NOT UPLOAD
+credentials
+credentials.json
+LocalConfig.json
+appsettings.local.json
+GoogleToken/
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.temp
+[Tt]humbs.db
+
+# NuGet
+*.nupkg
+packages/
